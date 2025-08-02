@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nature's Choice</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="main.js" defer></script>
+</head>
+<body>
+  <div class="plants">
+    <h1>Greenary Everywhere</h1>
+    <h2>Beautiful Nature is always there for you</h2>
+  </div>
+
+  <div class="filter-nav">
+    <a href="#">All plants</a>
+    <a href="#">Only Abies</a>
+    <a href="#">Only Quercus</a>
+  </div>
+
+  <div class="vegitation">
+    <!-- JavaScript will inject plant cards here -->
+  </div>
+
+  <!-- Hidden template to clone for each plant -->
+  <template id="plant-card">
+    <div class="plant-cards">
+      <div class="plant-card-text">
+        <h3>Common Name</h3>
+        <small><span class="sciname">Scientific Name</span></small>
+        <p class="description">Genus species_epithet</p>
+        <a href="#" class="primary-btn">Take Plant Home</a>
+      </div>
+      <div class="plant-card-photo">
+        <img src="" alt="Plant image..." />
+      </div>
+    </div>
+  </template>
+</body>
+</html>
